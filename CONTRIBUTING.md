@@ -23,4 +23,4 @@ node tools/build.cjs --check
 python3 -B tools/package.py --check
 ```
 
-Sources, tests and fictional examples ship under the project MIT License. By submitting work, only offer material you may distribute under that licence. The project license never authorizes processing or publishing anyone's private conversation.
+Sources, tests and fictional examples ship under the project MIT + NO CLAUDE (MITNC-1.0) License. By submitting work, only offer material you may distribute under that licence. The project license never authorizes processing or publishing anyone's private conversation.

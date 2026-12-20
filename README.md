@@ -2,7 +2,7 @@
 
 English · [简体中文](README.zh-CN.md)
 
-flyfishPhilo is an open-source notebook for developing your own philosophy through conversation with an AI agent. Start with a hunch or an experience. The agent asks about the words you used, one question at a time, to help you work out what you believe, why, and what might change your mind. Over time, the views you choose to keep form a record you can revisit and revise.
+flyfishPhilo is a source-available notebook for developing your own philosophy through conversation with an AI agent. Start with a hunch or an experience. The agent asks about the words you used, one question at a time, to help you work out what you believe, why, and what might change your mind. Over time, the views you choose to keep form a record you can revisit and revise.
 
 ## What does that look like?
 
@@ -51,4 +51,4 @@ node tools/build.cjs --check
 
 Further reading (in Chinese): [Method](docs/method.md) · [Host setup examples](docs/agent-hosts.md) · [Privacy](docs/privacy.md) · [Interoperability and test results](docs/interop.md).
 
-[MIT License](LICENSE) · [Contributing](CONTRIBUTING.md)
+[MIT + NO CLAUDE (MITNC-1.0) License](LICENSE) · [Contributing](CONTRIBUTING.md)

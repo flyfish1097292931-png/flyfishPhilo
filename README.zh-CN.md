@@ -83,4 +83,4 @@ node --test
 node tools/build.cjs --check
 ```
 
-[方法说明](docs/method.md) · [隐私与文件权限](docs/privacy.md) · [Agent 接入示例](docs/agent-hosts.md) · [协议实测](docs/interop.md) · [MIT](LICENSE) · [贡献规则](CONTRIBUTING.md)
+[方法说明](docs/method.md) · [隐私与文件权限](docs/privacy.md) · [Agent 接入示例](docs/agent-hosts.md) · [协议实测](docs/interop.md) · [MIT + NO CLAUDE (MITNC-1.0)](LICENSE) · [贡献规则](CONTRIBUTING.md)

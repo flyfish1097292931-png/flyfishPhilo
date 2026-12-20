@@ -1,7 +1,7 @@
 ---
 name: flyfish-philo
 description: "Guide one-question-at-a-time Socratic self-distillation. Use when someone wants to explore an idea in their agent, with optional local memory."
-license: MIT
+license: LicenseRef-MITNC-1.0
 compatibility: "Agent Skills; persistent mode uses a local stdio MCP server and Python 3.9+ standard library."
 metadata:
   author: "flyfishPhilo contributors"
